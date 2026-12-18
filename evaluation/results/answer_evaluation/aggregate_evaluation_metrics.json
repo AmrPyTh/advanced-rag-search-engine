@@ -1,0 +1,9 @@
+{
+  "rubric_id":"phase-e-source-rubric-v1","question_count":10,"answerable_count":8,"unanswerable_count":2,
+  "quality":{"answer_correctness":0.875,"answer_completeness":0.6771,"faithfulness_to_selected_context":1.0,"citation_structural_validity":1.0,"citation_semantic_support":1.0,"abstention_correctness":1.0,"false_abstention_rate":0.125,"operational_success_rate":1.0},
+  "outcome_classes":{"full_answers":4,"partial_answers":3,"appropriate_abstentions":2,"inappropriate_abstentions":1,"incorrect_answers":0,"operational_failures":0},
+  "latency_ms":{"mean":14187.5,"median":12609.5,"p95":28629.45,"maximum":34578.0},
+  "token_usage":{"input":{"total":17788,"average":1778.8},"output":{"total":803,"average":80.3},"thinking":{"total":0,"average":0.0},"overall":{"total":18591,"average":1859.1}},
+  "category_outcomes":{"definition":{"count":2,"answers":2,"abstentions":0},"mechanism":{"count":2,"answers":2,"abstentions":0},"architecture":{"count":2,"answers":2,"abstentions":0},"comparison":{"count":2,"answers":1,"abstentions":1},"unanswerable":{"count":2,"answers":0,"abstentions":2}},
+  "judgment_label":"AI-assisted source-based semantic assessment; not independently human verified","additional_llm_judging_requests":0
+}

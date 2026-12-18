@@ -1,0 +1,82 @@
+{
+  "phase": "K",
+  "date": "2026-12-15",
+  "status": "documentation_and_portfolio_demo_preparation_complete",
+  "ready_for_owner_approved_github_publication_and_phase_l": true,
+  "phase_l_started": false,
+  "remote_publication_performed": false,
+  "hosted_ci_verified": false,
+  "documentation": {
+    "readme_sections": 18,
+    "primary_mermaid_diagrams": 3,
+    "total_mermaid_blocks": 4,
+    "actual_screenshots": 3,
+    "demo_script": "docs/DEMO.md",
+    "fresh_clone_setup_documented": true,
+    "historical_reproduction_distinguished": true
+  },
+  "visual": {
+    "actual_edge_browser_capture": true,
+    "viewport": "1440x1000",
+    "synthetic_backend_disclosed": true,
+    "actual_gemini_requests": 0,
+    "production_retrieval_queries": 0,
+    "error_and_abstention_browser_capture": false,
+    "error_and_abstention_automated_tests": true
+  },
+  "validation": {
+    "focused_tests_passed": 32,
+    "portable_ci_tests_passed": 442,
+    "portable_ci_tests_failed": 0,
+    "full_suite_passed": 624,
+    "full_suite_failed": 0,
+    "full_suite_skipped": 0,
+    "repository_guard": "passed",
+    "documentation_guard": "passed",
+    "fresh_clone_simulation": "passed",
+    "dependency_check": "passed",
+    "compose_config": "passed",
+    "secret_scan": "passed"
+  },
+  "publication_candidate_before_manifest": {
+    "files": 166,
+    "bytes": 892405,
+    "repository_guard_sha256": "abd5346ba78156b92831b63d57a6e769fba0c9fc9261e79cdcd0da70f4427672",
+    "staged_files": 0,
+    "remotes": 0
+  },
+  "protected_sha256": {
+    "phase_j_manifest": "94b0f5741eca2c6071f934046897b9de3887358db63cc6ad23572002df0be826",
+    "phase_i_manifest": "f873d3d2164da5380454b1378bd3f5b10f18b8ccd63d802f7e6cc56e471d0acf",
+    "phase_h_manifest": "364f56cf4f859837b86e334484baee906eb393f964eda7f8b12530b48866cb7e",
+    "phase_g_manifest": "bad716ce32dba38347b7cacc230582202478f58e3d4c1367877ea00aadc2deb8",
+    "phase_f_manifest": "285ac53937a12be707cde3c9dab58bd584192ecb429b424dba80d732b8aa245f",
+    "phase_e_manifest": "4c8ce445ca80742eb2190793fe83b0fb33c2a0fd4ef711c7acea024bae92bd16",
+    "sqlite": "6f3e455ef34c976c2984ca02888b5c521aecca455784929d5130d0e2bba187ab"
+  },
+  "artifact_sha256": {
+    "README.md": "2c9d41fb2d9b4c502ad070014afc94e7fdee7bdfc28a701a7a0f2f4b1556621c",
+    "docs/ARCHITECTURE.md": "e2d23869b1d156518638e889505a415f61c2198a82b3211fc52cc7e8c7969383",
+    "docs/DEMO.md": "365605691ab4633bf6a4124e76dc4527cec2c78caaad136e97dcc8acd1751ed6",
+    "docs/images/application-overview.png": "1d038fda9490c9315688e72010a258fc338e77359d830d767f77a2f2857409d7",
+    "docs/images/answer-and-citations.png": "0bcc7cc0aba6bf2574ff4c8d320f9fec40806ceb302c9aa80fb6cfbe7cb070cb",
+    "docs/images/evaluation-dashboard.png": "b718c827ad50c6a8de4ccf296f602a3237898f93588023e90107876e33669d80",
+    "scripts/capture_portfolio_screenshots.mjs": "108472cc366616e4debcb597ee4ff5438655cef19c77507c207975522d556563",
+    "scripts/validate_documentation.py": "d14c756195c946e74372f0b2c466212902b04a0c199afa30f3fc995a82f6bb44",
+    "tests/test_documentation.py": "ab44d1ede00bd42d7710239230a3932889c1f01d0c1bdc8e0937b906df1d9101",
+    "requirements-backend.txt": "aa9df4534e3208b0470727eddaefcf7a4452fe825ad5245b80f5550995cc1c3f",
+    "scripts/run_api_mock_smoke.py": "6c36347681b0e33219323769ff3d7e9d99e9029b4005468fe3a35166941c4026",
+    "src/ui/components.py": "3c3e8665b8aef68e407743be26e7dd68ec97c9dee2bfc2b9dbb1bdabc890f9ed",
+    "STREAMLIT.md": "106991a1945f2cea9c5a36e8015113f3d79bb81576abc8c502154d86c8c0eb31",
+    ".gitignore": "9c266fc4b80176dfa7cef0ea4e37290dae745aab7aaad3c711918664e05a2905",
+    "scripts/validate_repository.py": "2118b46c8d5c97402da2a357fa30e11c0898e24256543305bf387fbe6dd355be",
+    "phase_k_validation.json": "7d8e014bc86fd099080704a8ec7374241caf1d79a6a109a063804466089f6371",
+    "phase_k_preparation_report.md": "b87f8f176b5e33062ad5da0452b928aca9d366aa53d04779f92c7d6c35f3129d"
+  },
+  "remaining_owner_actions": [
+    "Select a license if reuse rights should be granted.",
+    "Approve GitHub remote, visibility, staging, commit, and push.",
+    "Verify the first hosted CI run and GitHub Mermaid rendering.",
+    "Approve a one-retrieval/one-generation budget only if a genuine live demo is desired."
+  ]
+}

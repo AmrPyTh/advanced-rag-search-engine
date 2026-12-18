@@ -1,0 +1,97 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments and generated state
+.venv/
+.venv-*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs, caches, and temporary output
+*.log
+logs/
+.cache/
+.docker-cache/
+.ci/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# Local model caches and runtime stores
+huggingface/
+models/
+model_cache/
+qdrant_storage/
+data/**
+
+# Raw/derived evaluation content is retained locally but is not automatically
+# redistributable. Publish only the explicit dashboard and phase evidence below.
+evaluation/**
+!evaluation/results/
+evaluation/results/**
+!evaluation/results/pipeline_adoption/
+evaluation/results/pipeline_adoption/**
+!evaluation/results/pipeline_adoption/final_retrieval_approval_manifest.json
+!evaluation/results/heldout_evaluation/
+evaluation/results/heldout_evaluation/**
+!evaluation/results/heldout_evaluation/per_question_metrics.json
+!evaluation/results/answer_evaluation/
+evaluation/results/answer_evaluation/**
+!evaluation/results/answer_evaluation/aggregate_evaluation_metrics.json
+!evaluation/results/docker_implementation/
+evaluation/results/docker_implementation/**
+!evaluation/results/docker_implementation/phase_i_manifest.json
+!evaluation/results/docker_implementation/phase_i_validation.json
+!evaluation/results/docker_implementation/phase_i_implementation_report.md
+!evaluation/results/github_ci_preparation/
+!evaluation/results/github_ci_preparation/**
+!evaluation/results/portfolio_documentation/
+!evaluation/results/portfolio_documentation/**
+!evaluation/results/final_portfolio_demo/
+evaluation/results/final_portfolio_demo/**
+!evaluation/results/final_portfolio_demo/owner_acceptance/
+!evaluation/results/final_portfolio_demo/owner_acceptance/**
+
+# Local source documents and binary stores must be prepared by the user.
+*.pdf
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.lock
+
+# Historical root-level exploratory scripts are not part of the maintained suite.
+/test_*.py
+/test_retriever
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/

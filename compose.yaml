@@ -1,0 +1,159 @@
+name: advanced-rag
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.4-unprivileged
+    restart: unless-stopped
+    init: true
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333'"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    networks:
+      - rag_internal
+
+  model-cache-init:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    user: "0:0"
+    restart: "no"
+    command:
+      - python
+      - scripts/prepare_model_cache.py
+      - --host-cache
+      - /host-hf-cache
+      - --output-root
+      - /models
+    volumes:
+      - type: bind
+        source: ${HF_CACHE_HOST_PATH:?Set HF_CACHE_HOST_PATH to the existing Hugging Face hub cache}
+        target: /host-hf-cache
+        read_only: true
+      - model_cache:/models
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    networks:
+      - rag_internal
+
+  qdrant-init:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    restart: "no"
+    command:
+      - python
+      - scripts/migrate_sqlite_to_qdrant.py
+      - --sqlite
+      - /data/attention.db
+      - --url
+      - http://qdrant:6333
+      - --collection
+      - ${QDRANT_COLLECTION:-attention_chunks}
+    volumes:
+      - type: bind
+        source: ${SQLITE_DB_PATH:-./data/vector_store/attention.db}
+        target: /data/attention.db
+        read_only: true
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    networks:
+      - rag_internal
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m,mode=1777
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?Set GEMINI_API_KEY in the shell or an uncommitted .env file}
+      VECTOR_STORE_BACKEND: qdrant
+      QDRANT_MODE: server
+      QDRANT_URL: http://qdrant:6333
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-attention_chunks}
+      DENSE_MODEL_PATH: /models/dense
+      CROSS_ENCODER_MODEL_PATH: /models/cross_encoder
+      HF_HOME: /models/hf
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      HF_DATASETS_OFFLINE: "1"
+      TOKENIZERS_PARALLELISM: "false"
+    volumes:
+      - model_cache:/models:ro
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 60s
+    depends_on:
+      qdrant-init:
+        condition: service_completed_successfully
+      model-cache-init:
+        condition: service_completed_successfully
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    networks:
+      - rag_internal
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m,mode=1777
+    environment:
+      RAG_API_BASE_URL: http://api:8000
+      RAG_UI_CONNECT_TIMEOUT_SECONDS: "5"
+      RAG_UI_READ_TIMEOUT_SECONDS: "120"
+    ports:
+      - "127.0.0.1:${UI_PORT:-8501}:8501"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    depends_on:
+      api:
+        condition: service_healthy
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    networks:
+      - rag_internal
+
+networks:
+  rag_internal:
+    driver: bridge
+
+volumes:
+  qdrant_data:
+  model_cache:

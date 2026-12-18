@@ -1,0 +1,27 @@
+ARG PYTHON_IMAGE=python:3.10.19-slim-bookworm
+FROM ${PYTHON_IMAGE}
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PIP_NO_CACHE_DIR=1 \
+    HOME=/home/appuser
+
+RUN apt-get update \
+    && apt-get install --no-install-recommends -y ca-certificates libgomp1 \
+    && rm -rf /var/lib/apt/lists/* \
+    && groupadd --gid 10001 appuser \
+    && useradd --uid 10001 --gid 10001 --create-home --shell /usr/sbin/nologin appuser
+
+WORKDIR /app
+COPY requirements-backend.txt ./
+RUN python -m pip install --no-cache-dir -r requirements-backend.txt
+
+ENV PYTHONPATH=/app
+
+COPY --chown=10001:10001 src ./src
+COPY --chown=10001:10001 scripts/migrate_sqlite_to_qdrant.py scripts/compare_vector_stores.py scripts/prepare_model_cache.py ./scripts/
+
+USER 10001:10001
+EXPOSE 8000
+CMD ["python", "-m", "uvicorn", "src.api.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]

@@ -1,0 +1,116 @@
+{
+  "phase": "K",
+  "date": "2026-12-15",
+  "status": "passed_with_disclosed_visual_scope",
+  "documentation": {
+    "readme_sections": 18,
+    "mermaid_blocks_total": 4,
+    "primary_architecture_diagrams": 3,
+    "demo_duration_seconds": "60-90",
+    "readme_links": "passed",
+    "metric_accuracy": "passed",
+    "setup_command_consistency": "passed",
+    "github_hosted_mermaid_render_verified": false
+  },
+  "architecture": {
+    "system": "documented",
+    "offline_ingestion": "documented",
+    "online_retrieval_and_generation": "documented",
+    "production_stage_order_matches_code": true,
+    "rejected_experiments_shown_as_active": false
+  },
+  "visual_inspection": {
+    "status": "completed_with_limitations",
+    "method": "actual local Streamlit UI captured through installed Edge headless CDP",
+    "windows_computer_use_helper": "unavailable_after_required_reset_and_retry",
+    "viewport": {"width": 1440, "height": 1000},
+    "checked": [
+      "main layout", "question input", "Quality/Fast control", "backend readiness",
+      "synthetic answer presentation", "citation expander", "evidence display",
+      "latency", "token usage", "evaluation dashboard", "desktop readability"
+    ],
+    "not_browser_exercised": ["error state", "abstention state"],
+    "automated_state_coverage": ["error state", "full abstention", "partial abstention"],
+    "sensitive_content_found": false
+  },
+  "screenshots": {
+    "application_overview": {
+      "path": "docs/images/application-overview.png",
+      "bytes": 84806,
+      "sha256": "1d038fda9490c9315688e72010a258fc338e77359d830d767f77a2f2857409d7"
+    },
+    "answer_and_citations": {
+      "path": "docs/images/answer-and-citations.png",
+      "bytes": 94813,
+      "sha256": "0bcc7cc0aba6bf2574ff4c8d320f9fec40806ceb302c9aa80fb6cfbe7cb070cb"
+    },
+    "evaluation_dashboard": {
+      "path": "docs/images/evaluation-dashboard.png",
+      "bytes": 123807,
+      "sha256": "b718c827ad50c6a8de4ccf296f602a3237898f93588023e90107876e33669d80"
+    },
+    "response_source": "explicitly labeled deterministic synthetic fixture",
+    "actual_gemini_requests": 0,
+    "production_retrieval_queries": 0
+  },
+  "evaluation_documentation": {
+    "retrieval_questions": 25,
+    "semantic_chunks": 350,
+    "historical_backend": "SQLite",
+    "qdrant_full_heldout_reproduction_claimed": false,
+    "answer_questions": 10,
+    "answerable": 8,
+    "unanswerable": 2,
+    "ai_assisted_small_evaluation_disclosed": true,
+    "production_reliability_claimed": false
+  },
+  "validation": {
+    "focused_documentation_ui_repository_tests": {"passed": 32, "failed": 0},
+    "portable_ci_scope": {"passed": 442, "failed": 0, "warnings": 2},
+    "full_maintained_suite": {
+      "passed": 624,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 2,
+      "duration_seconds": 44.68
+    },
+    "fresh_clone_simulation": {
+      "status": "passed",
+      "files": 164,
+      "repository_guard": "passed",
+      "documentation_guard": "passed",
+      "portable_tests_passed": 442
+    },
+    "dependency_compatibility": "passed",
+    "docker_compose_config": "passed",
+    "secret_scan": "passed"
+  },
+  "publication_candidate_before_phase_k_evidence": {
+    "files": 164,
+    "bytes": 882438,
+    "staged_files": 0,
+    "remotes": 0
+  },
+  "accounting": {
+    "actual_gemini_requests": 0,
+    "production_retrieval_queries": 0,
+    "paid_api_activity": 0,
+    "github_pushes": 0,
+    "hosted_ci_runs": 0
+  },
+  "protected_sha256": {
+    "phase_j_manifest": "94b0f5741eca2c6071f934046897b9de3887358db63cc6ad23572002df0be826",
+    "phase_i_manifest": "f873d3d2164da5380454b1378bd3f5b10f18b8ccd63d802f7e6cc56e471d0acf",
+    "phase_h_manifest": "364f56cf4f859837b86e334484baee906eb393f964eda7f8b12530b48866cb7e",
+    "phase_g_manifest": "bad716ce32dba38347b7cacc230582202478f58e3d4c1367877ea00aadc2deb8",
+    "phase_f_manifest": "285ac53937a12be707cde3c9dab58bd584192ecb429b424dba80d732b8aa245f",
+    "phase_e_manifest": "4c8ce445ca80742eb2190793fe83b0fb33c2a0fd4ef711c7acea024bae92bd16",
+    "sqlite": "6f3e455ef34c976c2984ca02888b5c521aecca455784929d5130d0e2bba187ab"
+  },
+  "remaining_decisions": [
+    "Select a license if reuse rights should be granted.",
+    "Approve GitHub remote, visibility, staging, commit, and push.",
+    "Verify the first GitHub-hosted CI and Mermaid rendering.",
+    "Approve a separate one-retrieval/one-generation budget if a genuine live demo is desired."
+  ]
+}

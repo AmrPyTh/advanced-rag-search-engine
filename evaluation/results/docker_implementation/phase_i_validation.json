@@ -1,0 +1,138 @@
+{
+  "phase": "I",
+  "date": "2026-12-15",
+  "status": "passed",
+  "runtime": {
+    "docker_engine": "29.10.1",
+    "docker_desktop": "4.102.0",
+    "compose": "5.8.1",
+    "linux_containers": true,
+    "allocated_cpus": 4,
+    "allocated_memory_bytes": 6216527872,
+    "workspace_drive_free_bytes_before_build": 226967318528
+  },
+  "images": {
+    "api": {
+      "name": "advanced-rag-api:latest",
+      "id": "sha256:2d9cf9a19455adcff458ce9154baef8cf17ebd05e83e8b54b011aedee82989e5",
+      "size_bytes": 1912187423,
+      "python_base": "python:3.10.19-slim-bookworm",
+      "cpu_only": true
+    },
+    "ui": {
+      "name": "advanced-rag-ui:latest",
+      "id": "sha256:e4b3e6e9924fc0aadf6a45ca49778d4dc669bf85ecc618085c6451ba9fdbdc1c",
+      "size_bytes": 777456462,
+      "python_base": "python:3.10.19-slim-bookworm"
+    },
+    "qdrant": {
+      "name": "qdrant/qdrant:v1.20.4-unprivileged",
+      "id": "sha256:da8c67842e3d12bf4c553f43187e5777a23eaa73a40ed9014a14f6d7198a048c",
+      "size_bytes": 292658314,
+      "host_port_published": false
+    }
+  },
+  "compose": {
+    "configuration_validation": "passed",
+    "long_running_services": ["api", "ui", "qdrant"],
+    "one_shot_services": ["model-cache-init", "qdrant-init"],
+    "api_loopback_port": 8000,
+    "ui_loopback_port": 8501,
+    "internal_network": "advanced-rag_rag_internal",
+    "named_volumes": ["advanced-rag_qdrant_data", "advanced-rag_model_cache"]
+  },
+  "model_cache": {
+    "status": "passed",
+    "network_downloads": 0,
+    "dense_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "cross_encoder_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "first_run": "initialized",
+    "repeat_and_cold_restart": "already_initialized",
+    "non_root_readability": "passed"
+  },
+  "migration": {
+    "status": "passed",
+    "source_count": 350,
+    "migrated_count": 350,
+    "unique_chunk_ids": 350,
+    "vector_dimension": 384,
+    "distance": "Cosine",
+    "embeddings_regenerated": false,
+    "source_vector_digest": "2e508fc00572167097656e19ddfb4687751404dfc3f33859689a61bc874e3d4c",
+    "repeat_run_collection_created": false,
+    "count_before_restart": 350,
+    "count_after_restart": 350,
+    "count_after_cold_restart": 350
+  },
+  "vector_compatibility": {
+    "status": "passed",
+    "method": "three deterministic stored vectors; exact Qdrant search; no embedding inference",
+    "comparisons": 3,
+    "top_k": 10,
+    "ranking_matches": 3,
+    "metadata_matches": 3,
+    "maximum_score_difference": 1.4430389405628574e-7,
+    "tolerance": 1e-6
+  },
+  "smoke": {
+    "api_health": "ok",
+    "api_ready": true,
+    "api_docs_http_status": 200,
+    "api_backend": "qdrant",
+    "api_qdrant_mode": "server",
+    "external_provider_availability_verified": false,
+    "ui_health": "ok",
+    "ui_root_http_status": 200,
+    "ui_to_api_internal_dns": "passed",
+    "cold_restart": "passed",
+    "graceful_shutdown": "passed",
+    "volumes_retained_after_shutdown": true
+  },
+  "security": {
+    "api_user": "10001:10001",
+    "ui_user": "10001:10001",
+    "qdrant_user": "1000:1000",
+    "capabilities_dropped": "ALL",
+    "api_read_only_root": true,
+    "ui_read_only_root": true,
+    "credential_scope": "api runtime only",
+    "credential_exposed_or_persisted": false
+  },
+  "resource_snapshot": {
+    "qdrant_memory_mib": 33.65,
+    "api_memory_mib": 364.1,
+    "ui_memory_mib": 43.8,
+    "aggregate_memory_mib": 441.55
+  },
+  "tests": {
+    "focused_initial": {"passed": 61, "failed": 0},
+    "focused_after_corrections": {"passed": 48, "failed": 0},
+    "docker_deployment": {"passed": 10, "failed": 0},
+    "full_suite": {"passed": 608, "failed": 0, "skipped": 0, "duration_seconds": 114.69},
+    "warnings": 2
+  },
+  "accounting": {
+    "actual_gemini_requests": 0,
+    "production_rag_queries": 0,
+    "model_downloads_during_build_or_startup": 0,
+    "embedding_regeneration_runs": 0
+  },
+  "protected_sha256": {
+    "phase_h_manifest": "364f56cf4f859837b86e334484baee906eb393f964eda7f8b12530b48866cb7e",
+    "phase_g_manifest": "bad716ce32dba38347b7cacc230582202478f58e3d4c1367877ea00aadc2deb8",
+    "phase_f_manifest": "285ac53937a12be707cde3c9dab58bd584192ecb429b424dba80d732b8aa245f",
+    "phase_e_manifest": "4c8ce445ca80742eb2190793fe83b0fb33c2a0fd4ef711c7acea024bae92bd16",
+    "sqlite": "6f3e455ef34c976c2984ca02888b5c521aecca455784929d5130d0e2bba187ab"
+  },
+  "final_state": {
+    "stack_running": false,
+    "persistent_volumes_retained": true,
+    "ready_for_phase_j": true
+  },
+  "limitations": [
+    "The stack is local-development-only and is not hardened for public internet exposure.",
+    "No live Gemini generation or production RAG query was executed during Phase I.",
+    "The CPU-only API image is approximately 1.78 GiB because it contains the pinned ML runtime dependencies.",
+    "Persistent Docker volumes remain on the validated workstation and require an explicit destructive removal to reset."
+  ]
+}

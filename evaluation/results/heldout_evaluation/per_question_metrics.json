@@ -1,0 +1,1974 @@
+{
+  "HLD-A01": {
+    "candidate_pool": {
+      "absent_relevant_ids": [
+        "chunk_0520af008b6a5feb8066e16bfb11c128da8ccb3eddbd189a412392b42ef4f2ff",
+        "chunk_f7998fc0dd69421a0c5111f67de49a02a2b7a2d9ef2251eb05e6b73b25c070b5"
+      ],
+      "bm25_candidate_recall_at_30": 0.4,
+      "bm25_relevant_count": 2,
+      "dense_candidate_recall_at_30": 0.4,
+      "dense_relevant_count": 2,
+      "union_candidate_recall_at_up_to_60": 0.6,
+      "union_relevant_count": 3,
+      "union_size": 49
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.1111111111111111,
+        "precision": 0.1,
+        "recall": 0.2
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.1111111111111111,
+        "precision": 0.1,
+        "recall": 0.2
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-A02": {
+    "candidate_pool": {
+      "absent_relevant_ids": [
+        "chunk_3edb58e4f09f45bb75f1a3517ee7d89a2ad568c2d9aff2b76f1d46cf7fbd53ca",
+        "chunk_6339bb9e7e10efe2c64ff11436aa18000f68f9dd1f071a9672931fb19c25746f"
+      ],
+      "bm25_candidate_recall_at_30": 0.5,
+      "bm25_relevant_count": 3,
+      "dense_candidate_recall_at_30": 0.6666666666666666,
+      "dense_relevant_count": 4,
+      "union_candidate_recall_at_up_to_60": 0.6666666666666666,
+      "union_relevant_count": 4,
+      "union_size": 47
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 0.3333333333333333
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666
+      },
+      "5": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 0.16666666666666666
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.2,
+        "precision": 0.2,
+        "recall": 0.3333333333333333
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.2,
+        "precision": 0.2,
+        "recall": 0.16666666666666666
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": -0.1333333333333333,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": -0.3333333333333333,
+        "precision": -0.3333333333333333,
+        "recall": -0.16666666666666666
+      },
+      "5": {
+        "mrr": -0.1333333333333333,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-A03": {
+    "candidate_pool": {
+      "absent_relevant_ids": [
+        "chunk_6840c53853d3a8ca1d8d14ea3f08a8954f217072c3ac5ee5ed3260cd8ffa8b95",
+        "chunk_85f1d4602543b7a99ce74a99b49a1051cc6e5827a4c804ce4ceb6fbc0722be44",
+        "chunk_ddb4db12d3111935bda17f08ffc43fd642e21c7c6f53d073f11bdce86a2549de"
+      ],
+      "bm25_candidate_recall_at_30": 0.25,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 0.25,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 0.25,
+      "union_relevant_count": 1,
+      "union_size": 46
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.1,
+        "recall": 0.25
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.3333333333333333,
+        "recall": 0.25
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.2,
+        "recall": 0.25
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.1,
+        "recall": 0.25
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.3333333333333333,
+        "recall": 0.25
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.2,
+        "recall": 0.25
+      }
+    }
+  },
+  "HLD-A04": {
+    "candidate_pool": {
+      "absent_relevant_ids": [
+        "chunk_2fa39e3d153893a50403044065daf4822dbdb43f2ce34ff7eafcf7ce022c241c",
+        "chunk_6299d97c717ad6a94c5455801cbc03f05bd1c96aa64414f29f361b70654231a7"
+      ],
+      "bm25_candidate_recall_at_30": 0.16666666666666666,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 0.6666666666666666,
+      "dense_relevant_count": 4,
+      "union_candidate_recall_at_up_to_60": 0.6666666666666666,
+      "union_relevant_count": 4,
+      "union_size": 56
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.3,
+        "recall": 0.5
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.2,
+        "recall": 0.16666666666666666
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.16666666666666666
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.4,
+        "recall": 0.6666666666666666
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.6,
+        "recall": 0.5
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.16666666666666666
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.10000000000000003,
+        "recall": 0.16666666666666663
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.39999999999999997,
+        "recall": 0.33333333333333337
+      }
+    }
+  },
+  "HLD-A05": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 4,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 4,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 4,
+      "union_size": 44
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.25
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.3,
+        "recall": 0.75
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.6666666666666666,
+        "recall": 0.5
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.6,
+        "recall": 0.75
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.25
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.3,
+        "recall": 0.75
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.75
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.6,
+        "recall": 0.75
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.33333333333333337,
+        "recall": 0.25
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-C01": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 47
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-C02": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 0.8333333333333334,
+      "bm25_relevant_count": 5,
+      "dense_candidate_recall_at_30": 0.8333333333333334,
+      "dense_relevant_count": 5,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 6,
+      "union_size": 39
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.16666666666666666
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.3,
+        "recall": 0.5
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.4,
+        "recall": 0.3333333333333333
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.4,
+        "recall": 0.6666666666666666
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.6,
+        "recall": 0.5
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": -1.0,
+        "precision": -1.0,
+        "recall": -0.16666666666666666
+      },
+      "10": {
+        "mrr": -0.5,
+        "precision": 0.10000000000000003,
+        "recall": 0.16666666666666663
+      },
+      "3": {
+        "mrr": -0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": -0.5,
+        "precision": 0.19999999999999996,
+        "recall": 0.16666666666666669
+      }
+    }
+  },
+  "HLD-C03": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 0.6666666666666666,
+      "bm25_relevant_count": 2,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 3,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 3,
+      "union_size": 42
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.3333333333333333
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 0.3333333333333333
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 0.3333333333333333
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 0.6666666666666666
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333
+      },
+      "5": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 0.3333333333333333
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": -1.0,
+        "precision": -1.0,
+        "recall": -0.3333333333333333
+      },
+      "10": {
+        "mrr": -0.6666666666666667,
+        "precision": 0.1,
+        "recall": 0.3333333333333333
+      },
+      "3": {
+        "mrr": -0.6666666666666667,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": -0.6666666666666667,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-C04": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 0.5,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 2,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 2,
+      "union_size": 44
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 0.5
+      },
+      "5": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 0.5
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.5
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.6666666666666666,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.4,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.5
+      },
+      "10": {
+        "mrr": 0.6666666666666667,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.6666666666666667,
+        "precision": 0.3333333333333333,
+        "recall": 0.5
+      },
+      "5": {
+        "mrr": 0.6666666666666667,
+        "precision": 0.2,
+        "recall": 0.5
+      }
+    }
+  },
+  "HLD-C05": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 3,
+      "dense_candidate_recall_at_30": 0.6666666666666666,
+      "dense_relevant_count": 2,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 3,
+      "union_size": 45
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.25,
+        "precision": 0.1,
+        "recall": 0.3333333333333333
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.25,
+        "precision": 0.2,
+        "recall": 0.3333333333333333
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.3333333333333333
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.3,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.4,
+        "recall": 0.6666666666666666
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.3333333333333333
+      },
+      "10": {
+        "mrr": 0.75,
+        "precision": 0.19999999999999998,
+        "recall": 0.6666666666666667
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333
+      },
+      "5": {
+        "mrr": 0.75,
+        "precision": 0.2,
+        "recall": 0.3333333333333333
+      }
+    }
+  },
+  "HLD-D01": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 48
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-D02": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 43
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.25,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.25,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 0.75,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 0.75,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-D03": {
+    "candidate_pool": {
+      "absent_relevant_ids": [
+        "chunk_12cda5d038d1b4e81a9b9d2013d375f4b7f8583c17a9e125b8c805ddcc6bdb98",
+        "chunk_77ebbfab42e3bf12501ccaf83d33b22961562851fb003f30ecc1f9955bb10fe4"
+      ],
+      "bm25_candidate_recall_at_30": 0.3333333333333333,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 0.0,
+      "dense_relevant_count": 0,
+      "union_candidate_recall_at_up_to_60": 0.3333333333333333,
+      "union_relevant_count": 1,
+      "union_size": 43
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-D04": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 0.0,
+      "bm25_relevant_count": 0,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 52
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 0.6666666666666667,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.6666666666666667,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.6666666666666667,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-D05": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 54
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-M01": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 49
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-M02": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 43
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-M03": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 2,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 2,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 2,
+      "union_size": 43
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.16666666666666666,
+        "precision": 0.1,
+        "recall": 0.5
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.5
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 0.5
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.5
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 0.5
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.5
+      },
+      "10": {
+        "mrr": 0.8333333333333334,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.5
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 0.5
+      }
+    }
+  },
+  "HLD-M04": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 2,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 2,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 2,
+      "union_size": 48
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 0.5
+      },
+      "5": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.4,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 0.5
+      },
+      "5": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.4,
+        "recall": 1.0
+      }
+    }
+  },
+  "HLD-M05": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 47
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.25,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.25,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.08333333333333331,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.3333333333333333,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 0.08333333333333331,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-W01": {
+    "candidate_pool": {
+      "absent_relevant_ids": [
+        "chunk_2fa39e3d153893a50403044065daf4822dbdb43f2ce34ff7eafcf7ce022c241c",
+        "chunk_98da0cd839a64df7a3b6c05cc9880a89ac35db9531379f7ec1d3e24018036a57"
+      ],
+      "bm25_candidate_recall_at_30": 0.4,
+      "bm25_relevant_count": 2,
+      "dense_candidate_recall_at_30": 0.6,
+      "dense_relevant_count": 3,
+      "union_candidate_recall_at_up_to_60": 0.6,
+      "union_relevant_count": 3,
+      "union_size": 41
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.2,
+        "recall": 0.4
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.3333333333333333,
+        "recall": 0.2
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.4,
+        "recall": 0.4
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.2
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 0.4
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.2
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 0.2
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.2
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": -0.2,
+        "recall": -0.2
+      }
+    }
+  },
+  "HLD-W02": {
+    "candidate_pool": {
+      "absent_relevant_ids": [
+        "chunk_7f50f4f820e524f4aba66cbcf962ede0c5b19e28d1999c6ca8480ef6fa0e8494",
+        "chunk_bdefa5d971d71f965274a6c5862c182b0a5b683b214c7d8cf04f1939192b8710"
+      ],
+      "bm25_candidate_recall_at_30": 0.0,
+      "bm25_relevant_count": 0,
+      "dense_candidate_recall_at_30": 0.0,
+      "dense_relevant_count": 0,
+      "union_candidate_recall_at_up_to_60": 0.0,
+      "union_relevant_count": 0,
+      "union_size": 46
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-W03": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 43
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-W04": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 0.8,
+      "bm25_relevant_count": 4,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 5,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 5,
+      "union_size": 44
+    },
+    "dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.3,
+        "recall": 0.6
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": 0.6666666666666666,
+        "recall": 0.4
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.4,
+        "recall": 0.4
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.2
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.3,
+        "recall": 0.6
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 0.2
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.4,
+        "recall": 0.4
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 0.2
+      },
+      "10": {
+        "mrr": 0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.5,
+        "precision": -0.3333333333333333,
+        "recall": -0.2
+      },
+      "5": {
+        "mrr": 0.5,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  },
+  "HLD-W05": {
+    "candidate_pool": {
+      "absent_relevant_ids": [],
+      "bm25_candidate_recall_at_30": 1.0,
+      "bm25_relevant_count": 1,
+      "dense_candidate_recall_at_30": 1.0,
+      "dense_relevant_count": 1,
+      "union_candidate_recall_at_up_to_60": 1.0,
+      "union_relevant_count": 1,
+      "union_size": 46
+    },
+    "dense": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "optimized": {
+      "1": {
+        "mrr": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "10": {
+        "mrr": 1.0,
+        "precision": 0.1,
+        "recall": 1.0
+      },
+      "3": {
+        "mrr": 1.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0
+      },
+      "5": {
+        "mrr": 1.0,
+        "precision": 0.2,
+        "recall": 1.0
+      }
+    },
+    "paired_delta_optimized_minus_dense": {
+      "1": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "10": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "3": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "5": {
+        "mrr": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    }
+  }
+}

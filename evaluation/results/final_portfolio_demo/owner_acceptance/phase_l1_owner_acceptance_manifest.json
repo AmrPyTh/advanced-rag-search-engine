@@ -1,0 +1,112 @@
+{
+  "phase": "L.1",
+  "record_type": "owner_portfolio_acceptance_manifest",
+  "decision_date": "2026-12-16",
+  "sealed_date": "2026-12-18",
+  "status": "portfolio_accepted_with_documented_limitations",
+  "ready_for_phase_l2_github_publication": true,
+  "original_phase_l1_evidence_preserved": true,
+  "original_phase_l1_manifest_sha256": "7178eec4858f493172524c7a05d8feb90295617e8c6c0b97e032bf8082538c28",
+  "original_phase_l1_status": "incomplete_due_demo_02_acceptance_mismatch",
+  "original_outcomes": {
+    "DEMO-01": "passed_validated_grounded_answer",
+    "DEMO-02": "acceptance_mismatch_supported_partial_abstention_instead_of_expected_full_answer",
+    "DEMO-03": "passed_appropriate_abstention"
+  },
+  "owner_decision": {
+    "accepted_for_portfolio_publication": true,
+    "every_original_criterion_claimed_passed": false,
+    "demo_02_retroactively_marked_passed": false,
+    "fast_mode_operational_execution_accepted": true,
+    "fast_mode_completeness_limitation_preserved": true,
+    "frontend_execution_limitation_preserved": true
+  },
+  "runtime_accounting": {
+    "additional_retrieval_invocations": 0,
+    "additional_gemini_generation_attempts": 0,
+    "cumulative_retrieval_invocations": 39,
+    "cumulative_gemini_generation_attempts": 28,
+    "additional_model_discovery_requests": 0,
+    "additional_count_tokens_requests": 0,
+    "retries": 0,
+    "fallback_generation": 0
+  },
+  "publication_assets": {
+    "readme_updated": true,
+    "live_application_overview": "docs/images/live/live-application-overview.png",
+    "live_quality_answer": "docs/images/live/demo-01-quality.png",
+    "live_evaluation_dashboard": "docs/images/live/live-evaluation-dashboard.png",
+    "fast_or_abstention_screenshot_fabricated": false,
+    "synthetic_and_live_assets_distinguished": true,
+    "historical_metrics_preserved": true
+  },
+  "license": {
+    "file": "LICENSE",
+    "type": "MIT",
+    "copyright": "Copyright (c) 2026 Amr Khaled",
+    "original_project_code_only": true,
+    "unsupported_third_party_licensing_claims": false
+  },
+  "validation": {
+    "focused_documentation_publication_tests_passed": 17,
+    "portable_offline_ci_tests_passed": 442,
+    "full_maintained_suite_passed": 625,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 2,
+    "documentation_guard": "passed",
+    "repository_publication_guard": "passed_after_manifest_inclusion",
+    "secret_scan": "passed_after_manifest_inclusion",
+    "sqlite_quick_check": "ok",
+    "sqlite_integrity_check": "ok"
+  },
+  "phase_k_comparison": {
+    "phase_k_candidate_files": 167,
+    "phase_k_candidate_bytes": 896640,
+    "acceptance_candidate_before_manifest_files": 173,
+    "acceptance_candidate_before_manifest_bytes": 1211050,
+    "material_additions": [
+      "MIT LICENSE",
+      "three publication-reviewed live screenshots",
+      "owner acceptance decision and report"
+    ],
+    "material_updates": [
+      "README live-demonstration and limitation disclosures",
+      "documentation and repository guards",
+      "documentation and GitHub publication tests",
+      "publication exclusions for the owner-acceptance record"
+    ]
+  },
+  "artifact_sha256": {
+    "owner_acceptance_decision.json": "29843655fb4dc644555d9fb09ee45289a097211109dabb7cd86aafb7c62894ee",
+    "portfolio_acceptance_report.md": "a55fced06cebf3d9857b9f41b26f474de28f1d1c366e1c142fb8c81799a816e3",
+    "README.md": "aa21fa034555ae9e33059c6e0717856f35cb1d2ac303d1a300bd485e93d4dfce",
+    "LICENSE": "9004b5bae6cbfc506503dabaa1fedd9121dccf7040fe899d09288ca15b310dd2",
+    ".gitignore": "8cbc86706dc6543bb8c45241c0ef9c2bf275c930c3cbcaf57d0c8a426040560b",
+    "scripts/validate_documentation.py": "05fecee20e7a235ae17300e3eb0ca1c93f9ba631de90c7cbdbc1edeb56d8b095",
+    "scripts/validate_repository.py": "a81e20e05cc5949cfb14fa579951d1d70431769a583775db69deecaea8a92250",
+    "tests/test_documentation.py": "c57400e4a7168e8bf336fb0456772746cc7349a094b948ae6f2a9ebc488bd6ad",
+    "tests/test_github_ci.py": "7658fa3ddae92d99168c99ef3c1e3301038c00246662f69b6bb5c0475d8ed9cd",
+    "docs/images/live/live-application-overview.png": "5f655e65d57e33a364917b20d9ee0a13ea7bbc0b20c92bc5847dac2b0a698b77",
+    "docs/images/live/demo-01-quality.png": "2b4361302a657729aebdbe1ac25722c126f46206e135d2b4025c625e86ae6cf5",
+    "docs/images/live/live-evaluation-dashboard.png": "c8e8afe109966d5cfc234ddea6aced23520bda11f2c3b719ba819ee09de1d417"
+  },
+  "protected_sha256": {
+    "original_phase_l1_manifest": "7178eec4858f493172524c7a05d8feb90295617e8c6c0b97e032bf8082538c28",
+    "phase_k_manifest": "579c15731b6b48d38082d383b6c405a41cf88948c35f5cbd007053137b475bb1",
+    "phase_j_manifest": "94b0f5741eca2c6071f934046897b9de3887358db63cc6ad23572002df0be826",
+    "phase_i_manifest": "f873d3d2164da5380454b1378bd3f5b10f18b8ccd63d802f7e6cc56e471d0acf",
+    "phase_h_manifest": "364f56cf4f859837b86e334484baee906eb393f964eda7f8b12530b48866cb7e",
+    "phase_g_manifest": "bad716ce32dba38347b7cacc230582202478f58e3d4c1367877ea00aadc2deb8",
+    "phase_f_manifest": "285ac53937a12be707cde3c9dab58bd584192ecb429b424dba80d732b8aa245f",
+    "phase_e_manifest": "4c8ce445ca80742eb2190793fe83b0fb33c2a0fd4ef711c7acea024bae92bd16",
+    "sqlite": "6f3e455ef34c976c2984ca02888b5c521aecca455784929d5130d0e2bba187ab"
+  },
+  "publication_actions": {
+    "remote_created": false,
+    "files_staged": 0,
+    "commits_created": 0,
+    "pushes": 0,
+    "published": false
+  }
+}

@@ -1,0 +1,2 @@
+-r requirements-backend.txt
+PyMuPDF==1.28.2

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "phase": "C.7.4",
+  "project": "Advanced RAG Search Engine",
+  "approval_status": "retrieval_architecture_approved_for_integration",
+  "production_readiness": "production_readiness_not_assessed",
+  "approved_option": "Option C",
+  "approved_default_mode": "quality",
+  "approved_alternative_mode": "fast",
+  "approved_future_llm": {"model_family": "Qwen3-4B", "runtime": "Ollama"},
+  "frozen_evidence_sha256": {
+    "evaluation/heldout/heldout_ground_truth.csv": "3f31aff62edf5892d142c5099baa61cecc47f4ebc12803333e381331e32c9b04",
+    "evaluation/results/pipeline_validation/frozen_pipeline_manifest.json": "3d9dcb0cb3955cc354449ee1146811b7a2985455a65e0294a190f78ada3f6bb2",
+    "evaluation/results/heldout_evaluation_freeze_manifest.json": "14ec0847d5eaad3d42badb7842f9d9e5b8063bda05a2eaf8876b4ccd1d4e09e7",
+    "evaluation/results/pipeline_adoption/pipeline_adoption_manifest.json": "e87bfe9af6ecccdc034ff35640784cbf43665479a4b0a907b6def3256dde7aa6"
+  },
+  "new_artifacts_sha256": {
+    "retrieval_architecture_owner_approval.json": "741625be39b36b8a4ad408b0b9fba300a0ed4f1f4400e076d2859de5530ac393",
+    "approved_retrieval_configuration.json": "a516fe639605535743d831ef4b3e362c50e5d714ace4099c26e2d1aeed3fe48e",
+    "phase_c_completion_report.md": "f6f7982aab56db25cf421abbf1ccab0a18dcb54f5292b9ea1ea27cc73453b597",
+    "production_retrieval_integration_plan.md": "9824beefdca79cb1f5367a4423fd2820bcc4bcdf166daf5d049cf4aa48ae67d0"
+  },
+  "read_only_architecture_inspection_sha256": {
+    "src/retrieval/retriever.py": "7cda2627227b292b3e940d47f447db526f60218d68b4d78ccad652ad14b4aea6",
+    "src/embeddings/embedding_model.py": "92d205c390953ee880901c02c7dd195e73a002ddf65bcef33d65845f4962b207",
+    "src/vector_store/sqlite_store.py": "c6ec909695e2d0a12ddc8995acfc7a4f01806f99dcf91db4a0f98558372be670",
+    "evaluation/hybrid_retrieval.py": "bb2238efb53226a5fa92af14ea4d6c251833f89ee3d0fd01b8f19d45f82ef6f0",
+    "evaluation/cross_encoder_reranking.py": "91b28052eb385718ac6196d07003c599a763eecd795305c7abf6dc5f2017497d"
+  },
+  "supporting_results_full_precision": {
+    "dense": {
+      "precision_at_1": 0.36,
+      "precision_at_10": 0.124,
+      "recall_at_10": 0.6100000000000001,
+      "mrr_at_10": 0.5166666666666666,
+      "mean_latency_ms": 39.53782799973851
+    },
+    "optimized": {
+      "precision_at_1": 0.64,
+      "precision_at_10": 0.16000000000000003,
+      "recall_at_10": 0.7213333333333333,
+      "mrr_at_10": 0.7324444444444445,
+      "mean_latency_ms": 875.4164399995352
+    },
+    "all_12_aggregate_metrics_improved": true,
+    "recall_at_10_regressions": 0,
+    "mrr_at_10_regressions": 3,
+    "paired_bootstrap_intervals_positive": true,
+    "independent_validation": "passed"
+  },
+  "protected_file_integrity": {
+    "status": "passed",
+    "files_checked": 122,
+    "discrepancies": 0
+  },
+  "restrictions_observed": {
+    "retrieval_queries_executed": 0,
+    "heldout_evaluation_rerun": false,
+    "production_retrieval_code_modified": false,
+    "frozen_evaluation_modified": false,
+    "dependencies_installed": false,
+    "models_downloaded": false,
+    "qwen_run": false,
+    "phase_c_8_implementation_started": false,
+    "phase_d_started": false
+  },
+  "remaining_gates": [
+    "Phase C.8 implementation authorization and ranking-equivalence validation",
+    "Production concurrency, throughput, latency SLO, and cost evaluation",
+    "Ollama/Qwen environment and generation-configuration validation",
+    "Answer quality, groundedness, citation, and abstention evaluation"
+  ]
+}

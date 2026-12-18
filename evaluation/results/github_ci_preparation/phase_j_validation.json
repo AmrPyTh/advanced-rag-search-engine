@@ -1,0 +1,91 @@
+{
+  "phase": "J",
+  "date": "2026-12-15",
+  "status": "passed",
+  "git": {
+    "initialized": true,
+    "branch": "main",
+    "existing_history_preserved": true,
+    "commit_count": 0,
+    "remote_configured": false,
+    "files_staged": false,
+    "commit_created": false,
+    "remote_repository_created": false,
+    "push_performed": false
+  },
+  "publication_boundary": {
+    "proposed_files_before_phase_j_evidence": 153,
+    "proposed_bytes_before_phase_j_evidence": 537646,
+    "ignored_local_files": 47367,
+    "raw_pdfs_published": false,
+    "sqlite_or_qdrant_data_published": false,
+    "model_cache_published": false,
+    "runtime_journals_published": false,
+    "selected_dashboard_artifacts": 3,
+    "license_selected": false
+  },
+  "dataset_review": {
+    "third_party_source_redistribution_clear": false,
+    "derived_text_redistribution_clear": false,
+    "decision": "exclude_preserve_locally_document_owner_preparation",
+    "fresh_clone_production_data_required": true,
+    "offline_index_builder_added": true
+  },
+  "secret_scan": {
+    "proposed_files_scanned": 153,
+    "google_api_key_candidates": 0,
+    "openai_api_key_candidates": 0,
+    "github_token_candidates": 0,
+    "private_key_candidates": 0,
+    "real_env_file_present": false,
+    "git_history_commits_scanned": 0,
+    "status": "passed"
+  },
+  "ci": {
+    "workflow": ".github/workflows/ci.yml",
+    "events": ["push_main", "pull_request_main", "workflow_dispatch"],
+    "python": "3.10",
+    "permissions": {"contents": "read"},
+    "dependency_cache": "pip",
+    "credential_required": false,
+    "model_downloads": 0,
+    "actual_gemini_requests": 0,
+    "production_retrieval_queries": 0,
+    "github_hosted_run_executed": false
+  },
+  "validation": {
+    "repository_guard": "passed",
+    "workflow_yaml_parse": "passed",
+    "dependency_compatibility": "passed",
+    "docker_compose_config": "passed",
+    "gitignore_tests": "passed",
+    "portable_ci_tests": {"passed": 442, "failed": 0, "warnings": 2},
+    "fresh_clone_simulation": {
+      "status": "passed",
+      "copied_git_eligible_files": 153,
+      "tests_passed": 442,
+      "ignored_local_resources_available": false
+    },
+    "full_local_suite": {
+      "passed": 616,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 2,
+      "duration_seconds": 45.22
+    }
+  },
+  "protected_sha256": {
+    "phase_i_manifest": "f873d3d2164da5380454b1378bd3f5b10f18b8ccd63d802f7e6cc56e471d0acf",
+    "phase_h_manifest": "364f56cf4f859837b86e334484baee906eb393f964eda7f8b12530b48866cb7e",
+    "phase_g_manifest": "bad716ce32dba38347b7cacc230582202478f58e3d4c1367877ea00aadc2deb8",
+    "phase_f_manifest": "285ac53937a12be707cde3c9dab58bd584192ecb429b424dba80d732b8aa245f",
+    "phase_e_manifest": "4c8ce445ca80742eb2190793fe83b0fb33c2a0fd4ef711c7acea024bae92bd16",
+    "sqlite": "6f3e455ef34c976c2984ca02888b5c521aecca455784929d5130d0e2bba187ab"
+  },
+  "remaining_blockers": [
+    "The owner must select a license before granting reuse rights.",
+    "The owner must review, stage, commit, create or select a GitHub remote, and push.",
+    "GitHub-hosted CI remains unverified until the first hosted workflow completes.",
+    "Production execution from a fresh clone requires owner-supplied source data, pinned model snapshots, and a private credential."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "phase": "J",
+  "date": "2026-12-15",
+  "status": "github_ci_local_preparation_complete",
+  "ready_for_phase_k_documentation_and_portfolio_demo": true,
+  "phase_k_started": false,
+  "remote_publication_performed": false,
+  "github_hosted_ci_verified": false,
+  "git": {
+    "initialized": true,
+    "branch": "main",
+    "commit_count": 0,
+    "remote_count": 0,
+    "staged_file_count": 0
+  },
+  "publication_candidate_before_manifest": {
+    "files": 155,
+    "bytes": 546219,
+    "repository_guard_sha256": "272e218464e22e447f9fb6641b7fc235723ffe8bbac0c364a568245c57d3bcc7"
+  },
+  "ci": {
+    "portable_tests_passed": 442,
+    "portable_tests_failed": 0,
+    "fresh_clone_simulation": "passed",
+    "full_local_suite_passed": 616,
+    "full_local_suite_failed": 0,
+    "dependency_check": "passed",
+    "compose_config": "passed",
+    "repository_guard": "passed",
+    "actual_gemini_requests": 0,
+    "production_retrieval_queries": 0,
+    "model_downloads": 0
+  },
+  "publication_boundary": {
+    "third_party_documents_excluded": true,
+    "text_bearing_derived_artifacts_excluded": true,
+    "databases_and_runtime_stores_excluded": true,
+    "model_caches_excluded": true,
+    "selected_dashboard_artifacts_included": 3,
+    "owner_side_initialization_documented": true,
+    "license_selected": false
+  },
+  "protected_sha256": {
+    "phase_i_manifest": "f873d3d2164da5380454b1378bd3f5b10f18b8ccd63d802f7e6cc56e471d0acf",
+    "phase_h_manifest": "364f56cf4f859837b86e334484baee906eb393f964eda7f8b12530b48866cb7e",
+    "phase_g_manifest": "bad716ce32dba38347b7cacc230582202478f58e3d4c1367877ea00aadc2deb8",
+    "phase_f_manifest": "285ac53937a12be707cde3c9dab58bd584192ecb429b424dba80d732b8aa245f",
+    "phase_e_manifest": "4c8ce445ca80742eb2190793fe83b0fb33c2a0fd4ef711c7acea024bae92bd16",
+    "sqlite": "6f3e455ef34c976c2984ca02888b5c521aecca455784929d5130d0e2bba187ab"
+  },
+  "artifact_sha256": {
+    ".gitignore": "aedf0b89b9ee4e550b61741d6b633585decc887b9b0fdb08e8380f478ced8b25",
+    ".gitattributes": "fba3863c31deba10cad42ec0ef5e4beb7df13d8328805ff2eef75e2a2600754b",
+    ".env.example": "d7ba0e8f972f77368943ba7ffc0fa8e4340750911cffd6e6a54b04f37d2153c5",
+    "README.md": "b41a753d8dc6a416958d2adb754f675ebde3343f49b5a6626971562234bb1fcf",
+    "requirements-ci.txt": "dde2866097bf1bf778b4f3d89a9e7075aa568ec8e738a6fc169e7ceb9ba7b3f3",
+    "requirements-ingestion.txt": "2f11252a29a55aff7e9fb9c68311fcb8a10fbfaff7779f424edc79eb282ecc0f",
+    "ci_test_scope.txt": "717eebf1c38082171b8e8f77b7acd53e24191a24f26d17d791c2ff6e41078da9",
+    ".github/workflows/ci.yml": "5e8c53fd369f43157ec06622701f2e524970803847778f53f8f85021c7213588",
+    "scripts/build_sqlite_index.py": "cf03b342dc755a410f7a70a80d4d836343a9e872302daf3a62c35d6d67d372c7",
+    "scripts/run_portable_ci_tests.py": "09854eba770bc0a5b8e1a0e3c1fdb6f796734ec361764a8b0eeac9e33825ac07",
+    "scripts/validate_repository.py": "b1920511825b6a4f3a8c1fbb2af51bdf788f314e356c3edec463765b66d1c3c8",
+    "tests/test_github_ci.py": "e7489e323802c60ee3f58b3645251bab71e69420da64158a8cac04a56aa8b05b",
+    "phase_j_validation.json": "4beeb2d61605344022eead2f27fd57fd28ce89753fc446523aa3abba11e9e895",
+    "phase_j_preparation_report.md": "638bc9bf97ae9f584f1da7d01fd1415f27f97df9cb48881cce42200969d7f1e5"
+  },
+  "remaining_owner_actions": [
+    "Review and stage the proposed files.",
+    "Select a license if reuse rights should be granted.",
+    "Create or select the GitHub remote and visibility.",
+    "Commit and push only after review.",
+    "Verify the first GitHub-hosted Actions run."
+  ]
+}
